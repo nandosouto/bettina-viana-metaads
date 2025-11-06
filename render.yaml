@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: meta-ads-webhook
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --bind 0.0.0.0:$PORT app:app
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.9.0
+      - key: META_PIXEL_ID
+        value: 1192269896087841
+      - key: META_ACCESS_TOKEN
+        value: EAAZAmkqQZCtKABPZB9rjwXMcROTkw5q3enPlqgdy5ZCWsU7A8osOPCEJ6qaXccsFA1MMO59BeZAPniAAF3lCpNAgqSwwCyAiEgCOB7UYfAFbZCbZCmcnm9Q7gBS0fy3KJCEaufcd1AdMqtkvaSxAGIieiqm6M4vbs4fqy2heAeWXf6UX9RqPgi52DQcX892LgZDZD
